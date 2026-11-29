@@ -45,6 +45,11 @@ title: "私について"
     <span class="creation-title">Media Forge</span>
     <span class="creation-desc">ffmpeg でローカルに切り出し・変換・字幕付けできるツール。</span>
   </a>
+  <a class="creation-card" href="https://m3-preview-82u.pages.dev/" target="_blank" rel="noopener noreferrer">
+    <img src="/assets/creations/m3-preview.webp" alt="M3 試聴" width="800" height="500" loading="lazy" decoding="async" />
+    <span class="creation-title">M3 試聴</span>
+    <span class="creation-desc">M3 参加サークルの新譜を連続試聴。季節やジャンルで絞り込み可能。</span>
+  </a>
 </div>
 
 ## Creation 講義

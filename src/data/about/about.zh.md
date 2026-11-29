@@ -43,6 +43,11 @@ title: "關於"
     <span class="creation-title">影音工坊 Media Forge</span>
     <span class="creation-desc">在本機用 ffmpeg 擷取、轉檔、上字幕的影音工具。</span>
   </a>
+  <a class="creation-card" href="https://m3-preview-82u.pages.dev/" target="_blank" rel="noopener noreferrer">
+    <img src="/assets/creations/m3-preview.webp" alt="M3 試聽" width="800" height="500" loading="lazy" decoding="async" />
+    <span class="creation-title">M3 試聽</span>
+    <span class="creation-desc">連續試聽 M3 同人音樂展社團的新譜，可依季度、類型篩選。</span>
+  </a>
 </div>
 
 ## Creation 講義

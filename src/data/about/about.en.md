@@ -45,6 +45,11 @@ What's your ideal life? perhaps can you share with me.
     <span class="creation-title">Media Forge</span>
     <span class="creation-desc">Trim, convert and subtitle media locally.</span>
   </a>
+  <a class="creation-card" href="https://m3-preview-82u.pages.dev/" target="_blank" rel="noopener noreferrer">
+    <img src="/assets/creations/m3-preview.webp" alt="M3 Preview" width="800" height="500" loading="lazy" decoding="async" />
+    <span class="creation-title">M3 Preview</span>
+    <span class="creation-desc">Play new releases from M3 doujin music circles back to back.</span>
+  </a>
 </div>
 
 ## Creation Handouts
